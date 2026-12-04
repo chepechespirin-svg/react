@@ -22,6 +22,7 @@ function Navbar() {
             <li className="nav-item"><a className="nav-link" href="#sobre-mi">Sobre mí</a></li>
             <li className="nav-item"><a className="nav-link" href="#formacion">Formación</a></li>
             <li className="nav-item"><a className="nav-link" href="#habilidades">Habilidades</a></li>
+            <li className="nav-item"><a className="nav-link" href="#contacto">Contacto</a></li>
           </ul>
         </div>
       </div>

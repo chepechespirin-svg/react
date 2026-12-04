@@ -48,7 +48,7 @@ function Perfil() {
             </div>
 
             <div className="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
-              <a href="mailto:correo@ejemplo.com" className="btn btn-primary btn-lg px-4">
+              <a href="#contacto" className="btn btn-primary btn-lg px-4">
                 <i className="bi bi-send me-2"></i>Contáctame
               </a>
               <a href="#formacion" className="btn btn-outline-light btn-lg px-4">
